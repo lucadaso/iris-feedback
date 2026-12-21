@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iris feedback log</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f6f6f4;color:#1a1a1a;margin:0}
+main{max-width:1000px;margin:0 auto;padding:40px 24px}
+h1{font-size:28px;margin:0}p.sub{color:#666;margin:4px 0 32px}
+.panel{background:#fff;border-radius:6px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-weight:600;color:#666;font-size:12px;padding:12px 16px;border-bottom:1px solid #e5e5e5}
+td{padding:12px 16px;border-bottom:1px solid #f0f0f0;vertical-align:top;line-height:1.5}
+tr:last-child td{border-bottom:none}td.n{text-align:right;color:#888;font-variant-numeric:tabular-nums}
+td:nth-child(2){white-space:nowrap;color:#666}td:nth-child(3){font-weight:500;min-width:140px}
+</style></head><body><main>
+<h1>Iris feedback log</h1><p class="sub">Running feedback for the Iris developers. 6 entries.</p>
+<div class="panel"><table><thead><tr><th>#</th><th>Date</th><th>Area</th><th>Feedback</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>2026-12-20</td><td>App / chat loading</td><td>Opening chats takes a long time.</td></tr>
+<tr><td class="n">2</td><td>2026-12-20</td><td>Agent planning / speed tradeoffs</td><td>Over-indexes on avoiding short delays, choosing a greedy approach over a faster overall one. Example: to go through Instagram followers it wanted to browse Instagram directly instead of requesting the JSON data export, which takes ~10 min to generate but is much faster end to end.</td></tr>
+<tr><td class="n">3</td><td>2026-12-20</td><td>Model selection</td><td>No way to switch the chat to a smaller/cheaper model. Would like the option to get faster answers or use fewer tokens when the task does not need the top model.</td></tr>
+<tr><td class="n">4</td><td>2026-12-20</td><td>Feedback channel</td><td>There should be a dedicated feedback chat in Iris for sending feedback to the developers.</td></tr>
+<tr><td class="n">5</td><td>2026-12-20</td><td>Attachments</td><td>Attachments only accept files; you cannot attach a folder.</td></tr>
+<tr><td class="n">6</td><td>2026-12-20</td><td>Deploys / versions</td><td>A new version has no quick link to view it; you have to go to Deploys and click the link there.</td></tr>
+</tbody></table></div></main></body></html>
