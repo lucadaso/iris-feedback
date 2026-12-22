@@ -12,7 +12,7 @@ td{padding:12px 16px;border-bottom:1px solid #f0f0f0;vertical-align:top;line-hei
 tr:last-child td{border-bottom:none}td.n{text-align:right;color:#888;font-variant-numeric:tabular-nums}
 td:nth-child(2){white-space:nowrap;color:#666}td:nth-child(3){font-weight:500;min-width:140px}
 </style></head><body><main>
-<h1>Iris feedback log</h1><p class="sub">Running feedback for the Iris developers. 8 entries.</p>
+<h1>Iris feedback log</h1><p class="sub">Running feedback for the Iris developers. 12 entries.</p>
 <div class="panel"><table><thead><tr><th>#</th><th>Date</th><th>Area</th><th>Feedback</th></tr></thead><tbody>
 <tr><td class="n">1</td><td>2026-12-20</td><td>App / chat loading</td><td>Opening chats takes a long time.</td></tr>
 <tr><td class="n">2</td><td>2026-12-20</td><td>Agent planning / speed tradeoffs</td><td>Over-indexes on avoiding short delays, choosing a greedy approach over a faster overall one. Example: to go through Instagram followers it wanted to browse Instagram directly instead of requesting the JSON data export, which takes ~10 min to generate but is much faster end to end.</td></tr>
@@ -22,4 +22,8 @@ td:nth-child(2){white-space:nowrap;color:#666}td:nth-child(3){font-weight:500;mi
 <tr><td class="n">6</td><td>2026-12-20</td><td>Deploys / versions</td><td>A new version has no quick link to view it; you have to go to Deploys and click the link there.</td></tr>
 <tr><td class="n">7</td><td>2026-12-20</td><td>Page loading</td><td>Pages that never finish opening need a manual reload (Command-R) to load.</td></tr>
 <tr><td class="n">8</td><td>2026-12-20</td><td>Reload discoverability</td><td>There is no reload button anywhere in the app, so it is not discoverable that reloading is possible; someone had to tell me.</td></tr>
+<tr><td class="n">9</td><td>2026-12-20</td><td>Performance / battery</td><td>Iris runs the computer very hard: machine gets hot, fans on, battery drains very quickly. Hardware: M1 Max MacBook, macOS Sequoia.</td></tr>
+<tr><td class="n">10</td><td>2026-12-22</td><td>Credentials &amp; scope</td><td>Unclear how logins, email accounts and Google Calendar connections are saved, and at what level: account-wide vs. project vs. chat (projects vs. "Your Parameters"). Make the scopes obvious and streamline the workflow for saving them.</td></tr>
+<tr><td class="n">11</td><td>2026-12-22</td><td>Chat status indicator</td><td>The in-progress spinner on a chat sometimes keeps spinning even when the chat is not working.</td></tr>
+<tr><td class="n">12</td><td>2026-12-22</td><td>Keyboard shortcuts</td><td>Add keyboard shortcuts, e.g. one to jump to the next chat with an unread message.</td></tr>
 </tbody></table></div></main></body></html>
