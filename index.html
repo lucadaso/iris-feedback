@@ -12,7 +12,7 @@ td{padding:12px 16px;border-bottom:1px solid #f0f0f0;vertical-align:top;line-hei
 tr:last-child td{border-bottom:none}td.n{text-align:right;color:#888;font-variant-numeric:tabular-nums}
 td:nth-child(2){white-space:nowrap;color:#666}td:nth-child(3){font-weight:500;min-width:140px}
 </style></head><body><main>
-<h1>Iris feedback log</h1><p class="sub">Running feedback for the Iris developers. 12 entries.</p>
+<h1>Iris feedback log</h1><p class="sub">Running feedback for the Iris developers. 13 entries.</p>
 <div class="panel"><table><thead><tr><th>#</th><th>Date</th><th>Area</th><th>Feedback</th></tr></thead><tbody>
 <tr><td class="n">1</td><td>2026-12-20</td><td>App / chat loading</td><td>Opening chats takes a long time.</td></tr>
 <tr><td class="n">2</td><td>2026-12-20</td><td>Agent planning / speed tradeoffs</td><td>Over-indexes on avoiding short delays, choosing a greedy approach over a faster overall one. Example: to go through Instagram followers it wanted to browse Instagram directly instead of requesting the JSON data export, which takes ~10 min to generate but is much faster end to end.</td></tr>
@@ -26,4 +26,5 @@ td:nth-child(2){white-space:nowrap;color:#666}td:nth-child(3){font-weight:500;mi
 <tr><td class="n">10</td><td>2026-12-22</td><td>Credentials &amp; scope</td><td>Unclear how logins, email accounts and Google Calendar connections are saved, and at what level: account-wide vs. project vs. chat (projects vs. "Your Parameters"). Make the scopes obvious and streamline the workflow for saving them.</td></tr>
 <tr><td class="n">11</td><td>2026-12-22</td><td>Chat status indicator</td><td>The in-progress spinner on a chat sometimes keeps spinning even when the chat is not working.</td></tr>
 <tr><td class="n">12</td><td>2026-12-22</td><td>Keyboard shortcuts</td><td>Add keyboard shortcuts, e.g. one to jump to the next chat with an unread message.</td></tr>
+<tr><td class="n">13</td><td>2026-12-22</td><td>Credentials &amp; scope</td><td>Gave Gmail access via an app password, both as a saved parameter and in a chat, but another chat still keeps trying to log in to Gmail through the browser instead of using the saved app password. Saved credentials are not picked up consistently across chats.</td></tr>
 </tbody></table></div></main></body></html>
